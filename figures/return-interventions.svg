@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+<title id="title">Persistent memory, fewer repeated interventions</title>
+<desc id="desc">In six automated trials across eighteen browser sessions, session-only memory required twelve scripted return interventions, compared with six with persistent local memory, excluding navigation. Synthetic data; no human participants.</desc>
+<rect width="1200" height="720" fill="#F8F6F4"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#252332">
+<text x="72" y="68" font-size="20" font-weight="bold" letter-spacing="3">OMNI TAB  /  RESEARCH &amp; EVIDENCE</text>
+<text x="72" y="127" font-size="42" font-weight="bold">Persistent memory,</text>
+<text x="72" y="177" font-size="42" font-weight="bold">fewer repeated interventions.</text>
+<text x="72" y="224" font-size="22" fill="#595567">Scripted return interventions, excluding navigation</text>
+<text x="72" y="285" font-size="23" font-weight="bold">Session-only memory</text>
+<rect x="72" y="301" width="900" height="66" rx="12" fill="#DCDCE6"/>
+<text x="991" y="346" font-size="36" font-weight="bold">12</text>
+<text x="72" y="416" font-size="23" font-weight="bold">Persistent local memory</text>
+<rect x="72" y="432" width="450" height="66" rx="12" fill="#C94983"/>
+<text x="541" y="477" font-size="36" font-weight="bold">6</text>
+<text x="72" y="566" font-size="36" font-weight="bold" fill="#A52C64">50% fewer counted interventions</text>
+<text x="72" y="602" font-size="21">6 automated trials • 18 browser sessions • synthetic data</text>
+<path d="M72 630H1128" stroke="#C7C2CC" stroke-width="2"/>
+<text x="72" y="664" font-size="18" fill="#595567">Prototype benchmark · No human participants · 20 December 2026</text>
+<text x="72" y="690" font-size="18" fill="#595567">Danya Dotan · Founder, Dynamic Bridge</text>
+</g></svg>
