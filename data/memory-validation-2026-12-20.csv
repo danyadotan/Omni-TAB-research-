@@ -1,0 +1,7 @@
+metric,unit,session_only,persistent_local_memory
+sessions,count,4,4
+return_sessions,count,3,3
+correction_opportunities,count,9,9
+note_opportunities,count,3,3
+correction_reentries,count,9,0
+recorded_note_reentries,count,3,0
